@@ -39,6 +39,7 @@ public class HBConfig {
     @SerialEntry public MenuStyle menuStyle = MenuStyle.NORMAL;
     @SerialEntry public boolean shareTyping = true;
     @SerialEntry public LayAssistMode layAssist = LayAssistMode.SNEAK_TOGGLE;
+    @SerialEntry public boolean clientDoubleJump = true;
     @SerialEntry public List<String> hiddenMenus = new ArrayList<>();
     //@SerialEntry public boolean showMyName = true;
 }

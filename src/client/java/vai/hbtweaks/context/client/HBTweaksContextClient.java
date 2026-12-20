@@ -20,6 +20,7 @@ import vai.hbtweaks.context.client.listeners.ContextMenuTrigger;
 import vai.hbtweaks.context.client.listeners.LookAtInfoBox;
 import vai.hbtweaks.context.client.keyboard.WritingStatusSender;
 import vai.hbtweaks.context.client.network.ClientInfoPayloads;
+import vai.hbtweaks.context.client.network.DoubleJumpPayloads;
 import vai.hbtweaks.context.client.network.EffectPayloads;
 import vai.hbtweaks.context.client.network.MessagePayloads;
 import vai.hbtweaks.context.client.mouse.MouseTracker;
@@ -63,6 +64,7 @@ public class HBTweaksContextClient implements ClientModInitializer {
 		WritingStatusSender.init();
 		ScriptRunner.init();
 		GiveItemToPlayerPayloads.init();
+		DoubleJumpPayloads.init();
 
 		MouseTracker.register();
 		LayAssist.register();

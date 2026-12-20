@@ -10,6 +10,7 @@ import dev.isxander.yacl3.api.controller.EnumControllerBuilder;
 import dev.isxander.yacl3.api.controller.TickBoxControllerBuilder;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
+import vai.hbtweaks.context.client.network.DoubleJumpPayloads;
 
 public class ModMenuIntegration implements ModMenuApi {
 
@@ -29,6 +30,9 @@ public class ModMenuIntegration implements ModMenuApi {
 
     private static final Component o_lay =Component.translatable("hbtweaks.context.config.lay_assist");
     private static final Component o_lay_tt = Component.translatable("hbtweaks.context.config.lay_assist.tooltip");
+
+    private static final Component o_double_jump = Component.translatable("hbtweaks.context.config.client_double_jump");
+    private static final Component o_double_jump_tt = Component.translatable("hbtweaks.context.config.client_double_jump.tooltip");
 
     private static final Component v_lay_off = Component.translatable("hbtweaks.context.config.lay_assist.off");
     private static final Component v_lay_toggle = Component.translatable("hbtweaks.context.config.lay_assist.sneak_toggle");
@@ -97,6 +101,16 @@ public class ModMenuIntegration implements ModMenuApi {
                         .controller(opt -> EnumControllerBuilder.create(opt)
                                 .enumClass(HBConfig.LayAssistMode.class)
                                 .formatValue(ModMenuIntegration::layAssistLabel))
+                        .build())
+                .option(Option.<Boolean>createBuilder()
+                        .name(o_double_jump)
+                        .description(OptionDescription.of(o_double_jump_tt))
+                        .binding(def.clientDoubleJump, () -> cfg.clientDoubleJump, v -> {
+                            boolean changed = cfg.clientDoubleJump != v;
+                            cfg.clientDoubleJump = v;
+                            if (changed) DoubleJumpPayloads.onOptionChanged();
+                        })
+                        .controller(TickBoxControllerBuilder::create)
                         .build())
                 .build();
 
