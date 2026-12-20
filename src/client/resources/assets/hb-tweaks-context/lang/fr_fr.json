@@ -73,5 +73,7 @@
   "hbtweaks.context.notes.delete_confirm": "Supprimer la note de \"%s\" ?",
   "hbtweaks.context.giveitem": "Donner l'objet tenu",
   "hbtweaks.context.writing": "En train d'écrire...",
-  "key.hb-tweaks-context.cursor": "Curseur libre"
+  "key.hb-tweaks-context.cursor": "Curseur libre",
+  "hbtweaks.context.config.client_double_jump": "Double saut côté client",
+  "hbtweaks.context.config.client_double_jump.tooltip": "Sur les serveurs qui l'autorisent, votre client gère le double saut contre un mur au lieu du serveur : il réagit tout de suite, quel que soit votre ping. Désactivé, le serveur le gère comme avant."
 }

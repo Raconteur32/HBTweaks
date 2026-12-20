@@ -73,5 +73,7 @@
   "hbtweaks.context.notes.delete_confirm": "Delete the note on \"%s\" ?",
   "hbtweaks.context.giveitem": "Give held item",
   "hbtweaks.context.writing": "Is writing...",
-  "key.hb-tweaks-context.cursor": "Free cursor"
+  "key.hb-tweaks-context.cursor": "Free cursor",
+  "hbtweaks.context.config.client_double_jump": "Client-side double jump",
+  "hbtweaks.context.config.client_double_jump.tooltip": "On servers that allow it, your client runs the wall double jump instead of the server: it reacts at once, whatever your ping. When off, the server runs it as before."
 }
